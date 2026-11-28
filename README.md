@@ -31,8 +31,16 @@ Off Board Components:<br>
 
  For PCB production, I recommend JLCPCB; it is highly recommended to buy an ALUMINUM PCB for efficient heat spreading. 
 ## 3D Printed Parts Production
-Will add once testing is done!
-
+To print out the parts for the arm, download all the necessary files from the 3d_Print folder and use your slicer of choice to slice the files into G-code for your 3D printer.</br>
+Here is the list of how much of each item you will need:<\br>
+1. Bolt and Nut x4
+2. Arm x3
+3. Desk Clamp x1
+4. Container Bolt x1
+5. LED PCB Holder x1
+The screws may not fit easily into the holes; in this case, try to keep turning them in and out to sand them down a little. 
+<img width="3024" height="4032" alt="IMG_4268" src="https://github.com/user-attachments/assets/15741f00-0a20-49b7-bf84-ada80e4626d3" />
+<img width="1562" height="2824" alt="IMG_4265" src="https://github.com/user-attachments/assets/b4c9a835-a839-4388-a33e-06333840b4da" />
 
 ## Power Input
 <img width="281" height="203" alt="image" src="https://github.com/user-attachments/assets/27400bc2-1484-4492-9160-04feb5dca708" /><br>
